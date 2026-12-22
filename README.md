@@ -99,6 +99,21 @@ Se abrirá una pestaña en tu navegador web. Abre el archivo `1_analisis_sentimi
 
 ---
 
+## 🔬 Comparación de modelos
+
+| Modelo | Accuracy | F1 macro |
+|---|---|---|
+| Regresión logística | 0.872 | 0.872 |
+| SVM lineal | 0.871 | 0.871 |
+| Árbol de decisión | 0.716 | 0.716 |
+| Naive Bayes gaussiano | 0.643 | 0.643 |
+
+La regresión logística y el SVM quedan prácticamente empatados (0.1 puntos de diferencia).
+
+**Limitación:** la lista de *stop words* en inglés incluye "not", por lo que el modelo clasifica "This movie is not good" como positiva.
+
+---
+
 ## 📄 Licencia
 
 Este proyecto está bajo la Licencia MIT. Consulta el archivo [LICENSE](./LICENSE) para obtener más detalles.
